@@ -1,26 +1,85 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Members | DMKD Lab</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-gray-50">
+<body class="bg-gray-50 text-gray-800">
 
-<h1 class="text-3xl font-bold text-center py-10">Members</h1>
+<nav class="flex flex-col md:flex-row justify-between items-center px-6 md:px-8 py-4 bg-white shadow-sm">
+  <h1 class="text-xl font-bold">DMKD Lab</h1>
+  <div class="space-x-4 md:space-x-6 mt-3 md:mt-0">
+    <a href="index.html" class="hover:text-blue-600">Home</a>
+    <a href="publications.html" class="hover:text-blue-600">Publications</a>
+    <a href="members.html" class="text-blue-600 font-semibold">Members</a>
+    <a href="contact.html" class="hover:text-blue-600">Contact</a>
+  </div>
+</nav>
 
-<div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 px-6">
-
-  <div class="bg-white p-6 rounded-xl shadow text-center">
-    <h2 class="font-semibold">Dr. XYZ</h2>
-    <p class="text-gray-500">Supervisor</p>
+<section class="max-w-7xl mx-auto px-6 py-14">
+  <div class="text-center mb-12">
+    <h1 class="text-3xl md:text-4xl font-bold mb-3">Members</h1>
+    <p class="text-gray-600 max-w-2xl mx-auto">Meet the researchers and students contributing to the DMKD Lab.</p>
   </div>
 
-  <div class="bg-white p-6 rounded-xl shadow text-center">
-    <h2 class="font-semibold">Vansh Gaba</h2>
-    <p class="text-gray-500">Research Student</p>
-  </div>
+  <div class="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
 
-</div>
+    
+    <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+      <img src="images/son-tran.png" alt="Dr. Son Tran" class="w-full h-72 object-cover">
+      <div class="p-6">
+        <h2 class="text-xl font-semibold mb-1">Dr. Son Tran</h2>
+        <p class="text-gray-500 mb-3">Lead Researcher</p>
+        <p class="text-sm text-gray-600 leading-6"><span class="font-semibold">Research topics:</span> Artificial Intelligence, Machine Learning, Applied Data Science</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+      <img src="images/nayyar-zaidi.jpeg" alt="Dr. Nayyar Zaidi" class="w-full h-72 object-cover">
+      <div class="p-6">
+        <h2 class="text-xl font-semibold mb-1">Dr. Nayyar Zaidi</h2>
+        <p class="text-gray-500 mb-3">Lead Researcher</p>
+        <p class="text-sm text-gray-600 leading-6"><span class="font-semibold">Research topics:</span> Data Science, Machine Learning, Big Data, Big Models, Pattern Recognition, Statistical Data Analysis, Recommender Systems, Artificial Intelligence, Campaign Analysis, Online-marketing, Text Analytics, AB Testing, Training in Data Science, Distributed Frameworks for Machine Learning.</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+      <img src="images/hoang-son-pham.jpeg" alt="Hoang Son Pham" class="w-full h-72 object-cover">
+      <div class="p-6">
+        <h2 class="text-xl font-semibold mb-1">Hoang Son Pham</h2>
+        <p class="text-gray-500 mb-3">Research Group Member</p>
+        <p class="text-sm text-gray-600 leading-6 mb-3"><span class="font-semibold">Research topics:</span> Large Language Models, Generative Modeling, Privacy-Preserving Machine Learning, Federated Learning, Distributed Learning, Data-Centric AI</p>
+        <p class="text-sm text-gray-600 leading-6">I am a data science researcher focused on building robust and deployable AI systems, with core interests in large language models, generative modeling, and privacy-preserving machine learning. My research centers on federated and distributed learning, exploring how models can be trained across decentralized data while maintaining strong generalization and data privacy. I am particularly interested in generative models for data synthesis and representation learning, as well as data-centric AI approaches for handling noisy and imperfect datasets. My recent work includes developing a federated GAN-based framework (FedGANBLR) and fine-tuning and evaluating large language models within end-to-end production-oriented systems.</p>
+      </div>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-dashed border-gray-300 text-center">
+      <h2 class="font-semibold">Member Name</h2>
+      <p class="text-gray-500">PhD / Honours / Masters</p>
+      <p class="text-sm text-gray-500 mt-2">Research topics</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-dashed border-gray-300 text-center">
+      <h2 class="font-semibold">Member Name</h2>
+      <p class="text-gray-500">PhD / Honours / Masters</p>
+      <p class="text-sm text-gray-500 mt-2">Research topics</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-2xl shadow-sm border border-dashed border-gray-300 text-center">
+      <h2 class="font-semibold">Member Name</h2>
+      <p class="text-gray-500">PhD / Honours / Masters</p>
+      <p class="text-sm text-gray-500 mt-2">Research topics</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="text-center py-6 text-gray-500 border-t border-gray-200">
+  © 2026 DMKD Lab
+</footer>
 
 </body>
 </html>

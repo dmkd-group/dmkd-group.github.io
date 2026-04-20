@@ -2,62 +2,110 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Research Group</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DMKD Lab</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
 <body class="bg-gray-50 text-gray-800">
 
 <!-- Navbar -->
-<nav class="flex justify-between items-center px-8 py-4 bg-white shadow">
-  <h1 class="text-xl font-bold">Research Group</h1>
-  <div class="space-x-6">
-    <a href="index.html">Home</a>
-    <a href="publications.html">Publications</a>
-    <a href="members.html">Members</a>
-    <a href="contact.html">Contact</a>
+<nav class="flex flex-col md:flex-row justify-between items-center px-6 md:px-8 py-4 bg-white shadow-sm">
+  <h1 class="text-xl font-bold">DMKD Lab</h1>
+  <div class="space-x-4 md:space-x-6 mt-3 md:mt-0">
+    <a href="index.html" class="hover:text-blue-600">Home</a>
+    <a href="publications.html" class="hover:text-blue-600">Publications</a>
+    <a href="members.html" class="hover:text-blue-600">Members</a>
+    <a href="contact.html" class="hover:text-blue-600">Contact</a>
   </div>
 </nav>
 
 <!-- Hero -->
 <section class="relative">
-  <img src="images/banner.png" class="w-full h-[600px] object-cover">
-  <div class="absolute inset-0 bg-black/50 flex flex-col justify-center items-center text-white">
-    <h1 class="text-4xl font-bold">AI & IoT Research Group</h1>
-    <p>Advancing intelligent systems</p>
+  <img src="images/banner.png" alt="DMKD Lab Banner" class="w-full h-[420px] md:h-[560px] object-cover">
+  <div class="absolute inset-0 bg-black/55 flex flex-col justify-center items-center text-white text-center px-6">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">Welcome to DMKD Lab</h1>
+    <p class="text-lg md:text-xl max-w-2xl">Data Mining and Knowledge Discovery research with a focus on intelligent, trustworthy, and deployable AI systems.</p>
   </div>
 </section>
 
-<!-- Research -->
-<section class="max-w-6xl mx-auto py-12 px-6">
+<!-- About -->
+<section class="max-w-6xl mx-auto py-14 px-6">
   <h2 class="text-2xl font-bold mb-4">Research Interests</h2>
-  <p class="text-gray-600">
-    Artificial Intelligence, Machine Learning, IoT systems, security, and real-world applications.
+  <p class="text-gray-600 leading-7 max-w-4xl">
+    DMKD Lab explores data mining, knowledge discovery, machine learning, large language models, privacy-preserving AI, federated learning, generative modeling, and real-world AI applications.
   </p>
 </section>
 
 <!-- News -->
-<section class="bg-white py-12 px-6">
-  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6">
+<section class="bg-white py-14 px-6">
+  <div class="max-w-6xl mx-auto">
+    <h2 class="text-2xl font-bold mb-8">Latest News</h2>
 
-    <div class="p-6 rounded-xl shadow">
-      <h3 class="font-semibold">IEEE Paper Accepted</h3>
-      <p class="text-sm text-gray-500">2026</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-2xl shadow-sm border border-gray-100">
+        <p class="text-sm text-blue-600 font-semibold mb-2">10-04-2026</p>
+        <h3 class="font-semibold mb-2">Paper Accepted</h3>
+        <p class="text-sm text-gray-600 leading-6">Our paper, “Augmented Reality for Situational Tele-Mentorship: Supporting Junior Doctors in Rural Healthcare Consultations with Medical Specialists,” has been accepted for publication in Rural and Remote Health.</p>
+      </div>
+
+      <div class="p-6 rounded-2xl shadow-sm border border-gray-100">
+        <p class="text-sm text-blue-600 font-semibold mb-2">02-04-2026</p>
+        <h3 class="font-semibold mb-2">Mini Seminar</h3>
+        <p class="text-sm text-gray-600 leading-6">“Real-time REM Sleep Stage Detection using Deep Learning”. Presenter: Emeritus Professor Daniel Sylver, Acadia University, Canada.</p>
+      </div>
+
+      <div class="p-6 rounded-2xl shadow-sm border border-gray-100">
+        <p class="text-sm text-blue-600 font-semibold mb-2">15-03-2026</p>
+        <h3 class="font-semibold mb-2">Scholarship Opportunity</h3>
+        <p class="text-sm text-gray-600 leading-6">Two scholarships available for application. Due-date Sunday, 22nd March 2026.</p>
+      </div>
     </div>
-
-    <div class="p-6 rounded-xl shadow">
-      <h3 class="font-semibold">Research Grant Awarded</h3>
-    </div>
-
-    <div class="p-6 rounded-xl shadow">
-      <h3 class="font-semibold">PhD Positions Open</h3>
-    </div>
-
   </div>
 </section>
 
-<footer class="text-center py-6 text-gray-500">
-  © 2026 Research Group
+<!-- Members Preview -->
+<section class="max-w-6xl mx-auto py-14 px-6">
+  <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
+    <div>
+      <h2 class="text-2xl font-bold mb-2">Our Members</h2>
+      <p class="text-gray-600">Meet the researchers and students contributing to DMKD Lab.</p>
+    </div>
+    <a href="members.html" class="inline-block px-5 py-2.5 bg-gray-900 text-white rounded-lg hover:bg-black w-fit">View All Members</a>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-6">
+
+    <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+      <img src="images/son-tran.png" alt="Dr. Son Tran" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h3 class="font-semibold text-lg">Dr. Son Tran</h3>
+        <p class="text-sm text-gray-500 mb-2">Lead Researcher</p>
+        <p class="text-sm text-gray-600">Artificial Intelligence, Machine Learning, Applied Data Science</p>
+      </div>
+    </div>
+    <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+      <img src="images/nayyar-zaidi.jpeg" alt="Dr. Nayyar Zaidi" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h3 class="font-semibold text-lg">Dr. Nayyar Zaidi</h3>
+        <p class="text-sm text-gray-500 mb-2">Lead Researcher</p>
+        <p class="text-sm text-gray-600">Data Mining, Knowledge Discovery, Machine Learning, Responsible AI</p>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-sm overflow-hidden border border-gray-100">
+      <img src="images/hoang-son-pham.jpeg" alt="Hoang Son Pham" class="w-full h-64 object-cover">
+      <div class="p-5">
+        <h3 class="font-semibold text-lg">Hoang Son Pham</h3>
+        <p class="text-sm text-gray-500 mb-2">Research Group Member</p>
+        <p class="text-sm text-gray-600">LLMs, Generative Modeling, Privacy-Preserving ML, Federated Learning</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center py-6 text-gray-500 border-t border-gray-200">
+  © 2026 DMKD Lab
 </footer>
 
 </body>
